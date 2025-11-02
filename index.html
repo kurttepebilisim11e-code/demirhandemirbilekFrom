@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chara'nın kişisel web sitesi. Hakkımda, iletişim ve form sayfalarına erişim sağlayın.">
+    <meta name="keywords" content="Chara, kişisel web, hakkımda, iletişim, form">
+    <meta name="author" content="Chara">
+    <title>Chara'nın Kişisel Web Sitesi</title>
+    <style>
+        body 
+        {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh;
+            background-image:url(img/Bg.jpeg); 
+            background-repeat:no-repeat;
+            background-size:cover;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .header-img 
+        {
+            width: 180px;
+            height: 180px;
+            margin-bottom: 30px;
+            border-radius: 50%; 
+            object-fit: cover; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+        }
+
+        a {
+            text-decoration: none;
+            color: #007bff;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px 0;
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #fff; 
+            border-radius: 25px; 
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1); 
+            transition: all 0.3s ease; 
+        }
+
+        a:hover
+        {
+            background-color: #007bff; 
+            color: #fff; 
+            transform: translateY(-3px); 
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        @media (max-width: 600px)
+        {
+            a {
+                font-size: 18px;
+                padding: 10px 20px;
+            }
+
+            .header-img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+        h1
+        {
+            color:white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Chara</h1>
+    <img src="img/Chara.jpeg" alt="" class="header-img">
+
+    <a href="Hakkımda.html">HAKKIMDA</a>    
+    <a href="İletişim.html">İLETİŞİM</a>
+    <a href="Form.html">FORM</a>
+</body>
+</html>
