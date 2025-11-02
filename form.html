@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Bilgi Formu</title>
+    <style>
+        body {
+            background-color:#5f1a1a;
+            font-family: Arial, sans-serif;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .form-container {
+            background-color: #ffffff; /* Beyaz form arka planı */
+            padding: 20px;
+            border-radius: 10px;
+            width: 400px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #1e90ff; /* Mavi başlık rengi */
+            margin-bottom: 20px;
+        }
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #1e90ff; /* Mavi sınırlar */
+            background-color: #f1faff; /* Hafif mavi arka plan */
+            color: #333;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #1e90ff; /* Mavi buton */
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #4682b4; /*Buton hover efekti*/
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Kişisel Bilgi Formu</h2>
+    <form>
+        <label for="name">Ad Soyad:</label>
+        <input type="text" id="name" name="name" required style="width: 350px;">
+
+        <label for="age">Yaş:</label>
+        <input type="number" id="age" name="age" required style="width: 350px;">
+
+        <label for="gender">Cinsiyet:</label>
+        <select id="gender" name="gender">
+            <option value="erkek">Erkek</option>
+            <option value="kadın">Kadın</option>
+            <option value="diğer">Diğer</option>
+        </select>
+
+        <label for="languages">Bildiklerin Diller:</label>
+        <textarea id="languages" name="languages" rows="4" placeholder="Dillerinizi yazın..." style="width: 350px;"></textarea>
+
+        <label for="hobbies">Hobileriniz:</label>
+        <textarea id="hobbies" name="hobbies" rows="4" placeholder="Hobilerinizi yazın..." style="width: 350px;"></textarea>
+
+        <button type="submit">Gönder</button>
+    </form>
+</div>
+
+</body>
+</html>
